@@ -4,7 +4,7 @@ I'm interested in solving complex problems, understanding how systems work, and 
 
 *Driven by curiosity. Committed to continuous growth.*
 
-## Skills
+## Skill
 
 - **Languages:** ![JavaScript](https://img.shields.io/badge/JavaScript-c7a008?style=flat-square&logo=javascript&logoColor=white)
 - **Backend:** ![Node.js](https://img.shields.io/badge/Node.js-3c873a?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express.js-404d59?style=flat-square&logo=express&logoColor=white) ![REST API](https://img.shields.io/badge/REST_API-0f6e8c?style=flat-square)
